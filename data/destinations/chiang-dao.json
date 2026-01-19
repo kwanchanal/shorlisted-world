@@ -1,0 +1,302 @@
+{
+  "id": "chiang-dao",
+  "slug": "chiang-dao",
+  "name": {
+    "en": "Chiang Dao",
+    "th": "เชียงดาว",
+    "zh": "清道",
+    "fr": "Chiang Dao",
+    "ru": "Чианг Дао"
+  },
+  "tagline": {
+    "en": "Mountain village with cave temples and cool air",
+    "th": "หมู่บ้านภูเขากับถ้ำวัดและอากาศเย็น",
+    "zh": "有洞穴寺庙和凉爽空气的山村",
+    "fr": "Village de montagne avec temples dans des grottes et air frais",
+    "ru": "Горная деревня с пещерными храмами и прохладным воздухом"
+  },
+  "hero_image": "/images/destinations/chiang-dao.svg",
+  "overview": {
+    "en": "Chiang Dao sits at the foot of Doi Chiang Dao, Thailand's third-highest peak. Just 70km north of Chiang Mai, it feels like another world—cool mountain air, misty mornings, and a pace that encourages long breakfasts and afternoon naps.\n\nThe town draws a mix of hikers, birdwatchers, and burned-out city dwellers seeking reset. The famous Chiang Dao Cave attracts day-trippers, but the real magic is in the surrounding countryside: hot springs, hill tribe villages, and trails through old-growth forest.\n\nNights here can drop to 10°C in winter, a novelty for tropical Thailand. Pack layers. The local coffee scene has exploded recently, with excellent roasters using northern beans.",
+    "th": "เชียงดาวตั้งอยู่เชิงดอยเชียงดาว ยอดเขาสูงอันดับสามของไทย อยู่ห่างจากเชียงใหม่แค่ 70 กม. แต่รู้สึกเหมือนอีกโลก—อากาศภูเขาเย็นสบาย เช้าหมอกลง และจังหวะที่เชิญชวนให้กินอาหารเช้ายาวๆ และงีบตอนบ่าย\n\nเมืองนี้ดึงดูดทั้งนักเดินป่า นักดูนก และคนเมืองที่หมดไฟมาชาร์จแบตใหม่ ถ้ำเชียงดาวที่มีชื่อเสียงดึงดูดนักท่องเที่ยวไปกลับ แต่ความมหัศจรรย์แท้จริงอยู่รอบๆ: บ่อน้ำพุร้อน หมู่บ้านชาวเขา และเส้นทางเดินผ่านป่าดั้งเดิม"
+  },
+  "facts": {
+    "door_to_door_time": "2-3 hours from Chiang Mai",
+    "transport_type": "Bus / Car",
+    "daily_budget": "800-1,500 THB",
+    "best_season": "Nov-Feb (cool season)",
+    "languages": ["Thai", "English (basic)"]
+  },
+  "shortlists": {
+    "eat": [
+      {
+        "id": "chiang-dao-eat-1",
+        "name": {
+          "en": "Chiang Dao Nest",
+          "th": "เชียงดาว เนสท์"
+        },
+        "description": {
+          "en": "Farm-to-table restaurant on a beautiful property. Thai and international dishes using local ingredients. Reserve for dinner.",
+          "th": "ร้านอาหารฟาร์มถึงโต๊ะในพื้นที่สวยงาม อาหารไทยและต่างชาติใช้วัตถุดิบท้องถิ่น จองสำหรับมื้อเย็น"
+        },
+        "price_range": "mid",
+        "map_link": "https://maps.google.com/?q=19.3612,98.9645"
+      },
+      {
+        "id": "chiang-dao-eat-2",
+        "name": {
+          "en": "Pa Thip Khao Soi",
+          "th": "ป้าทิพย์ข้าวซอย"
+        },
+        "description": {
+          "en": "The local legend for khao soi. Unpretentious shop, legendary noodles. Cash only, closes early.",
+          "th": "ตำนานท้องถิ่นข้าวซอย ร้านเรียบง่าย ก๋วยเตี๋ยวระดับตำนาน เงินสดเท่านั้น ปิดเร็ว"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Closes by 2pm or when noodles run out. Go early.",
+          "th": "ปิดตอนบ่าย 2 หรือเมื่อก๋วยเตี๋ยวหมด ไปเช้า"
+        }
+      },
+      {
+        "id": "chiang-dao-eat-3",
+        "name": {
+          "en": "Malee's Nature Lovers Bungalows Restaurant",
+          "th": "ร้านอาหารมาลี"
+        },
+        "description": {
+          "en": "Longtime backpacker favorite. Reliable Thai food, peaceful garden setting. Good vegetarian options.",
+          "th": "ที่โปรดของแบกเป้มานาน อาหารไทยที่เชื่อถือได้ บรรยากาศสวนสงบ มีตัวเลือกมังสวิรัติดี"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "stay": [
+      {
+        "id": "chiang-dao-stay-1",
+        "name": {
+          "en": "Chiang Dao Hut",
+          "th": "เชียงดาว ฮัท"
+        },
+        "description": {
+          "en": "Charming wooden bungalows with mountain views. Popular with nature photographers. Book ahead.",
+          "th": "บังกะโลไม้มีเสน่ห์พร้อมวิวภูเขา ยอดนิยมกับช่างภาพธรรมชาติ จองล่วงหน้า"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "chiang-dao-stay-2",
+        "name": {
+          "en": "Malee's Nature Lovers",
+          "th": "มาลี เนเจอร์ เลิฟเวอร์ส"
+        },
+        "description": {
+          "en": "Classic backpacker bungalows. Basic but clean, great garden, good vibe. Social atmosphere.",
+          "th": "บังกะโลแบกเป้คลาสสิก พื้นฐานแต่สะอาด สวนสวย บรรยากาศดี"
+        },
+        "price_range": "budget"
+      },
+      {
+        "id": "chiang-dao-stay-3",
+        "name": {
+          "en": "Khum Lanna",
+          "th": "คุ้มล้านนา"
+        },
+        "description": {
+          "en": "Boutique resort with pool and spa. Traditional Lanna architecture. Good for couples.",
+          "th": "รีสอร์ทบูติกมีสระว่ายน้ำและสปา สถาปัตยกรรมล้านนาดั้งเดิม เหมาะสำหรับคู่รัก"
+        },
+        "price_range": "high"
+      }
+    ],
+    "do": [
+      {
+        "id": "chiang-dao-do-1",
+        "name": {
+          "en": "Chiang Dao Cave (Tham Chiang Dao)",
+          "th": "ถ้ำเชียงดาว"
+        },
+        "description": {
+          "en": "Extensive cave system with Buddhist shrines. Hire a local guide with lantern for the deeper sections. Allow 1-2 hours.",
+          "th": "ระบบถ้ำกว้างขวางมีศาลพุทธ จ้างไกด์ท้องถิ่นมีตะเกียงสำหรับส่วนลึก ใช้เวลา 1-2 ชั่วโมง"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Wear shoes with grip - floor is uneven and slippery. Bring a flashlight.",
+          "th": "สวมรองเท้ากันลื่น - พื้นไม่เรียบและลื่น นำไฟฉายมา"
+        },
+        "map_link": "https://maps.google.com/?q=19.4012,98.9234"
+      },
+      {
+        "id": "chiang-dao-do-2",
+        "name": {
+          "en": "Doi Chiang Dao Summit Trek",
+          "th": "เดินป่ายอดดอยเชียงดาว"
+        },
+        "description": {
+          "en": "2-day trek to Thailand's third-highest peak. Requires permit and guide from Wildlife Sanctuary office. Best Nov-Feb.",
+          "th": "เดินป่า 2 วันสู่ยอดเขาสูงอันดับสามของไทย ต้องมีใบอนุญาตและไกด์จากสำนักงานเขตรักษาพันธุ์สัตว์ป่า ดีที่สุด พ.ย.-ก.พ."
+        },
+        "price_range": "mid",
+        "watch_out": {
+          "en": "Permits limited to 100 people/day. Book at least a week ahead during peak season.",
+          "th": "ใบอนุญาตจำกัด 100 คน/วัน จองล่วงหน้าอย่างน้อยสัปดาห์ช่วงไฮซีซั่น"
+        }
+      },
+      {
+        "id": "chiang-dao-do-3",
+        "name": {
+          "en": "Pha Daeng Hot Springs",
+          "th": "บ่อน้ำพุร้อนผาแดง"
+        },
+        "description": {
+          "en": "Natural hot springs in the forest. Bring your own food for the BBQ area. Less crowded on weekdays.",
+          "th": "บ่อน้ำพุร้อนธรรมชาติในป่า นำอาหารมาเองสำหรับโซนบาร์บีคิว คนน้อยวันธรรมดา"
+        },
+        "price_range": "budget",
+        "map_link": "https://maps.google.com/?q=19.3567,98.9412"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "chiang-dao-cafe-1",
+        "name": {
+          "en": "Chiang Dao Coffee",
+          "th": "เชียงดาว คอฟฟี่"
+        },
+        "description": {
+          "en": "Excellent single-origin from local farms. Beautiful mountain view terrace. Try the cold brew.",
+          "th": "ซิงเกิลออริจินยอดเยี่ยมจากฟาร์มท้องถิ่น ระเบียงวิวภูเขาสวยงาม ลองโคลด์บรูว์"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "chiang-dao-cafe-2",
+        "name": {
+          "en": "Good Earth Coffee",
+          "th": "กู๊ด เอิร์ธ คอฟฟี่"
+        },
+        "description": {
+          "en": "Specialty coffee roaster with tasting room. Can buy beans to take home. Very knowledgeable staff.",
+          "th": "คั่วกาแฟพิเศษมีห้องชิม ซื้อเมล็ดกลับบ้านได้ พนักงานความรู้ดีมาก"
+        },
+        "price_range": "mid"
+      }
+    ],
+    "hidden_gems": [
+      {
+        "id": "chiang-dao-gem-1",
+        "name": {
+          "en": "Wat Tham Pha Plong",
+          "th": "วัดถ้ำผาปล่อง"
+        },
+        "description": {
+          "en": "Forest meditation temple with 510 steps to the summit. Monks practice here - respectful visitors welcome. Stunning views.",
+          "th": "วัดป่าทำสมาธิ 510 ขั้นสู่ยอด พระปฏิบัติที่นี่ - ยินดีต้อนรับผู้เยี่ยมชมที่เคารพ วิวสวยมาก"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Dress modestly (cover shoulders and knees). Maintain silence on the grounds.",
+          "th": "แต่งกายสุภาพ (ปิดไหล่และเข่า) รักษาความเงียบในบริเวณ"
+        }
+      }
+    ]
+  },
+  "transport_playbooks": [
+    {
+      "id": "chiang-dao-transport-bus",
+      "title": {
+        "en": "Yellow Bus from Chiang Mai",
+        "th": "รถเมล์เหลืองจากเชียงใหม่"
+      },
+      "type": "public",
+      "total_time": "2 hours",
+      "total_cost": "40-50 THB",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Yellow Bus from Chang Puak Gate",
+            "th": "รถเมล์เหลืองจากประตูช้างเผือก"
+          },
+          "description": {
+            "en": "Buses depart every 20-30 minutes from 6am to 6pm. Look for 'Chiang Dao' on the front. Pay driver directly.",
+            "th": "รถออกทุก 20-30 นาทีตั้งแต่ 6 โมงเช้าถึง 6 โมงเย็น มองหา 'เชียงดาว' ด้านหน้า จ่ายคนขับโดยตรง"
+          },
+          "duration": "1.5-2 hours",
+          "cost": "40-50 THB",
+          "tips": {
+            "en": "Tell driver your destination - buses continue past Chiang Dao town.",
+            "th": "บอกคนขับจุดหมาย - รถวิ่งต่อผ่านตัวเมืองเชียงดาว"
+          }
+        }
+      ],
+      "last_mile": {
+        "en": "Many guesthouses are walkable from main road. Otherwise, motorbike taxis wait at the market (20-50 THB).",
+        "th": "เกสต์เฮาส์หลายแห่งเดินได้จากถนนใหญ่ ไม่งั้นมอเตอร์ไซค์รับจ้างรอที่ตลาด (20-50 บาท)"
+      },
+      "buffer_recommendation": "+30 minutes",
+      "pro_tips": [
+        {
+          "en": "Sit on the left side for mountain views on the way up.",
+          "th": "นั่งด้านซ้ายเพื่อดูวิวภูเขาขาขึ้น"
+        }
+      ]
+    },
+    {
+      "id": "chiang-dao-transport-motorbike",
+      "title": {
+        "en": "Rent a Motorbike",
+        "th": "เช่ามอเตอร์ไซค์"
+      },
+      "type": "private",
+      "total_time": "1.5 hours",
+      "total_cost": "250-300 THB/day rental",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Rent motorbike in Chiang Mai",
+            "th": "เช่ามอเตอร์ไซค์ในเชียงใหม่"
+          },
+          "description": {
+            "en": "Automatic scooters from 200-300 THB/day. Need license and passport copy. Many shops on Moon Muang Road.",
+            "th": "สกู๊ตเตอร์ออโต้ 200-300 บาท/วัน ต้องใช้ใบขับขี่และสำเนาพาสปอร์ต ร้านเยอะบนถนนมูลเมือง"
+          },
+          "duration": "30 min",
+          "cost": "250-300 THB/day"
+        },
+        {
+          "order": 2,
+          "title": {
+            "en": "Ride Highway 107 North",
+            "th": "ขี่ทางหลวง 107 เหนือ"
+          },
+          "description": {
+            "en": "Scenic route through rice fields and mountains. Well-paved, easy ride. Gas stations every 15-20km.",
+            "th": "เส้นทางสวยผ่านทุ่งนาและภูเขา ถนนดี ขับง่าย ปั๊มน้ำมันทุก 15-20 กม."
+          },
+          "duration": "1-1.5 hours",
+          "tips": {
+            "en": "Fill up before leaving Chiang Mai. Less options near Chiang Dao.",
+            "th": "เติมน้ำมันก่อนออกจากเชียงใหม่ ตัวเลือกน้อยใกล้เชียงดาว"
+          }
+        }
+      ],
+      "last_mile": {
+        "en": "Having your own wheels is ideal - attractions are spread out and songthaews are rare.",
+        "th": "มีรถของตัวเองดีที่สุด - สถานที่ท่องเที่ยวกระจาย สองแถวหายาก"
+      },
+      "buffer_recommendation": "+30 minutes"
+    }
+  ],
+  "itineraries": ["chiang-dao-2day-nature"],
+  "contributor_id": "mark-chiang-mai",
+  "last_updated": "2025-01-10",
+  "filters": {
+    "hobbies": ["hiking", "coffee", "nature", "photography", "meditation"],
+    "vibes": ["chill", "nature", "spiritual"],
+    "distance_km": 70,
+    "difficulty": "easy"
+  }
+}

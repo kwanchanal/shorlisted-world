@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "destinations": "Destinations",
+    "about": "About",
+    "contribute": "Contribute"
+  },
+  "home": {
+    "hero": {
+      "tagline": "Not-So-Secret Lists from Locals",
+      "headline": "Trip shortlists from local friends",
+      "subheadline": "Local tips, like a friend recommending—so exploring faraway places feels easier and more fun.",
+      "subheadline_short": "Making faraway places feel closer.",
+      "cta_primary": "Explore Destinations",
+      "cta_secondary": "How It Works"
+    },
+    "friend_note": {
+      "title": "A note from a local friend",
+      "content": "\"Hey! I know you're planning a trip. Forget the tourist traps—here's where I actually go. Prices are real, times include buffer, and I've marked what to avoid.\""
+    },
+    "how_it_works": {
+      "title": "How ShortListed Works",
+      "step1_title": "Curated by Locals",
+      "step1_desc": "Every recommendation comes from someone who actually lives there or visits regularly",
+      "step2_title": "Real Logistics",
+      "step2_desc": "Door-to-door times, honest price anchors, and transport playbooks that actually work",
+      "step3_title": "No Fluff",
+      "step3_desc": "Short sentences. Practical info. What to do and what to avoid."
+    },
+    "featured": {
+      "title": "Featured Destinations",
+      "view_all": "View All Destinations"
+    },
+    "contributors": {
+      "title": "Local Experts",
+      "subtitle": "Meet the locals who live there, know the secrets, and share their authentic experiences with you.",
+      "view_all": "View All Experts"
+    }
+  },
+  "destinations": {
+    "title": "Destinations",
+    "search_placeholder": "Search destinations...",
+    "filters": {
+      "hobbies": "Hobbies",
+      "vibes": "Vibes",
+      "distance": "Distance",
+      "difficulty": "Difficulty"
+    },
+    "card": {
+      "view_details": "View Details",
+      "from_bangkok": "from Bangkok"
+    },
+    "no_results": "No destinations match your filters",
+    "clear_filters": "Clear Filters"
+  },
+  "destination": {
+    "overview": "Overview",
+    "quick_facts": "Quick Facts",
+    "door_to_door": "Door-to-door Time",
+    "transport_type": "Transport Type",
+    "daily_budget": "Daily Budget",
+    "best_season": "Best Season",
+    "languages": "Languages",
+    "shortlists": {
+      "title": "ShortLists",
+      "eat": "Eat",
+      "stay": "Stay",
+      "do": "Do",
+      "cafes": "Cafes",
+      "hidden_gems": "Hidden Gems"
+    },
+    "transport": {
+      "title": "Transport Playbooks",
+      "view_guide": "View Full Guide"
+    },
+    "itineraries": {
+      "title": "Itineraries",
+      "days": "{count, plural, =1 {1 Day} other {# Days}}",
+      "view": "View Itinerary"
+    },
+    "contributor": {
+      "title": "Local Expert",
+      "last_updated": "Last updated",
+      "view_profile": "View Profile"
+    },
+    "price_range": {
+      "budget": "Budget",
+      "mid": "Mid-range",
+      "high": "High-end"
+    },
+    "watch_out": "Watch out"
+  },
+  "itinerary": {
+    "duration": "Duration",
+    "difficulty": "Difficulty",
+    "budget": "Budget",
+    "day": "Day {number}",
+    "warnings": "Heads up",
+    "map_link": "View on Map",
+    "related": "Related Itineraries",
+    "download": "Download PDF",
+    "share": "Share"
+  },
+  "transport": {
+    "overview": "Route Overview",
+    "options": "Transport Options",
+    "step_by_step": "Step-by-Step Guide",
+    "last_mile": "Last Mile Tips",
+    "timing": "Timing & Buffers",
+    "cost": "Cost Breakdown",
+    "pro_tips": "Pro Tips"
+  },
+  "contributor": {
+    "about": "About",
+    "expertise": "Expertise",
+    "coverage": "Coverage Areas",
+    "style": "Travel Style",
+    "contributions": "Contributions",
+    "years_local": "{count, plural, =1 {1 year} other {# years}} local experience"
+  },
+  "footer": {
+    "tagline": "Making faraway places feel closer.",
+    "explore": "Explore",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "disclaimer": "Price Disclaimer",
+    "copyright": "© {year} ShortListed.World. All rights reserved."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "back": "Back",
+    "share": "Share",
+    "save": "Save",
+    "thb": "THB"
+  },
+  "ai": {
+    "placeholder": "Where would you like to travel? Just ask...",
+    "voice_input": "Voice search",
+    "greeting": "Hi! Where would you like to go today?",
+    "typing": "Searching...",
+    "quick_actions": {
+      "beach": "Beach",
+      "mountain": "Mountain",
+      "food": "Food",
+      "explore": "Explore",
+      "surprise": "Surprise me"
+    },
+    "suggestions": {
+      "weekend": "Weekend getaway near Bangkok",
+      "family": "Family-friendly trips",
+      "budget": "Budget travel"
+    }
+  }
+}

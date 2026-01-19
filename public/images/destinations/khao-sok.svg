@@ -1,0 +1,42 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A472A"/>
+      <stop offset="100%" style="stop-color:#2E7D4A"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#20B2AA"/>
+      <stop offset="100%" style="stop-color:#008B8B"/>
+    </linearGradient>
+    <linearGradient id="limestone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#696969"/>
+      <stop offset="100%" style="stop-color:#2F4F4F"/>
+    </linearGradient>
+  </defs>
+  <!-- Background jungle -->
+  <rect width="800" height="600" fill="url(#sky3)"/>
+  <!-- Lake -->
+  <ellipse cx="400" cy="450" rx="500" ry="200" fill="url(#water)"/>
+  <!-- Limestone karsts -->
+  <polygon points="100,600 130,250 180,200 220,280 250,600" fill="url(#limestone)"/>
+  <polygon points="250,600 300,180 350,120 420,200 480,600" fill="#4A5D4A"/>
+  <polygon points="500,600 550,220 600,150 660,180 700,250 750,600" fill="url(#limestone)"/>
+  <!-- Jungle on karsts -->
+  <ellipse cx="165" cy="220" rx="50" ry="30" fill="#228B22"/>
+  <ellipse cx="360" cy="140" rx="60" ry="35" fill="#2E8B2E"/>
+  <ellipse cx="620" cy="170" rx="55" ry="32" fill="#228B22"/>
+  <!-- Floating raft houses -->
+  <g transform="translate(300,420)">
+    <rect x="0" y="0" width="60" height="30" fill="#8B4513"/>
+    <polygon points="0,0 30,-20 60,0" fill="#A0522D"/>
+  </g>
+  <g transform="translate(450,450)">
+    <rect x="0" y="0" width="50" height="25" fill="#8B4513"/>
+    <polygon points="0,0 25,-18 50,0" fill="#A0522D"/>
+  </g>
+  <!-- Water reflection -->
+  <rect x="0" y="400" width="800" height="200" fill="white" opacity="0.1"/>
+  <!-- Text -->
+  <text x="400" y="530" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold">Khao Sok</text>
+  <text x="400" y="575" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle">เขาสก</text>
+</svg>

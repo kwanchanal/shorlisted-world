@@ -1,0 +1,318 @@
+{
+  "id": "koh-kood",
+  "slug": "koh-kood",
+  "name": {
+    "en": "Koh Kood",
+    "th": "เกาะกูด",
+    "zh": "沽岛",
+    "fr": "Koh Kood",
+    "ru": "Ко Куд"
+  },
+  "tagline": {
+    "en": "Thailand's last quiet island",
+    "th": "เกาะสงบสุดท้ายของไทย",
+    "zh": "泰国最后的宁静岛屿",
+    "fr": "La dernière île tranquille de Thaïlande",
+    "ru": "Последний тихий остров Таиланда"
+  },
+  "hero_image": "/images/destinations/koh-kood.svg",
+  "overview": {
+    "en": "Koh Kood remains one of Thailand's most pristine islands, largely untouched by mass tourism. The fourth-largest island in Thailand, it offers crystal-clear waters, dense jungle interiors, and a pace of life that feels decades removed from the mainland.\n\nUnlike its neighbors Koh Chang and Koh Mak, Koh Kood has resisted large-scale development. There are no 7-Elevens, no ATMs (bring cash), and limited nightlife. This is exactly the point. You come here to disconnect, swim in waterfalls, and eat fresh seafood on quiet beaches.\n\nThe island is home to a small fishing community and several rubber plantations. Most visitors stay on the west coast, where the best beaches and resorts cluster. The interior remains wild, accessible only by dirt roads and motorbike.",
+    "th": "เกาะกูดยังคงเป็นหนึ่งในเกาะที่บริสุทธิ์ที่สุดของประเทศไทย แทบไม่ถูกรบกวนจากการท่องเที่ยวแบบหมู่คณะ เกาะที่ใหญ่เป็นอันดับสี่ของไทยมีน้ำใสแจ๋ว ป่าทึบภายใน และวิถีชีวิตที่ช้าลงหลายสิบปีจากแผ่นดินใหญ่\n\nต่างจากเพื่อนบ้านอย่างเกาะช้างและเกาะหมาก เกาะกูดต้านทานการพัฒนาขนาดใหญ่ ไม่มีเซเว่น ไม่มีตู้เอทีเอ็ม (นำเงินสดมา) และไนท์ไลฟ์จำกัด นี่คือจุดประสงค์ คุณมาที่นี่เพื่อตัดการเชื่อมต่อ ว่ายน้ำในน้ำตก และกินอาหารทะเลสดบนชายหาดเงียบสงบ"
+  },
+  "facts": {
+    "door_to_door_time": "6-7 hours from Bangkok",
+    "transport_type": "Van + Ferry",
+    "daily_budget": "1,500-3,000 THB",
+    "best_season": "Nov-Apr",
+    "languages": ["Thai", "English (limited)"]
+  },
+  "shortlists": {
+    "eat": [
+      {
+        "id": "koh-kood-eat-1",
+        "name": {
+          "en": "Baan Makok Restaurant",
+          "th": "ร้านบ้านมะกอก"
+        },
+        "description": {
+          "en": "Local family restaurant serving the best crab curry on the island. Simple setting, excellent food. Cash only.",
+          "th": "ร้านอาหารครอบครัวท้องถิ่นเสิร์ฟแกงปูที่ดีที่สุดบนเกาะ บรรยากาศเรียบง่าย อาหารยอดเยี่ยม"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Opens for lunch only. Gets crowded around 12pm. Arrive early.",
+          "th": "เปิดเฉพาะมื้อกลางวัน คนเยอะช่วงเที่ยง มาเช้า"
+        },
+        "map_link": "https://maps.google.com/?q=11.6534,102.5612"
+      },
+      {
+        "id": "koh-kood-eat-2",
+        "name": {
+          "en": "Tinkerbell Restaurant",
+          "th": "ร้านทิงเกอร์เบลล์"
+        },
+        "description": {
+          "en": "Beachfront seafood with stunning sunset views. Higher prices but worth it for the atmosphere and fresh catches.",
+          "th": "ร้านอาหารทะเลริมหาด วิวพระอาทิตย์ตกสวย ราคาสูงกว่าแต่คุ้มกับบรรยากาศ"
+        },
+        "price_range": "mid",
+        "map_link": "https://maps.google.com/?q=11.6401,102.5523"
+      },
+      {
+        "id": "koh-kood-eat-3",
+        "name": {
+          "en": "Mama's Kitchen",
+          "th": "ครัวแม่"
+        },
+        "description": {
+          "en": "No-frills local Thai food. The pad kra pao is surprisingly good. Popular with dive instructors.",
+          "th": "อาหารไทยท้องถิ่นไม่หวือหวา ผัดกะเพราอร่อยเกินคาด ยอดนิยมกับครูสอนดำน้ำ"
+        },
+        "price_range": "budget",
+        "map_link": "https://maps.google.com/?q=11.6489,102.5567"
+      }
+    ],
+    "stay": [
+      {
+        "id": "koh-kood-stay-1",
+        "name": {
+          "en": "Soneva Kiri",
+          "th": "โซเนวา คีรี"
+        },
+        "description": {
+          "en": "Ultra-luxury eco-resort with treetop dining and private beaches. Exceptional but expensive.",
+          "th": "รีสอร์ทหรูระดับสูงสุดเป็นมิตรกับสิ่งแวดล้อม มีร้านอาหารบนต้นไม้และชายหาดส่วนตัว"
+        },
+        "price_range": "high",
+        "watch_out": {
+          "en": "Book months in advance. Minimum 3-night stay during peak season.",
+          "th": "จองล่วงหน้าหลายเดือน พักขั้นต่ำ 3 คืนช่วงไฮซีซั่น"
+        }
+      },
+      {
+        "id": "koh-kood-stay-2",
+        "name": {
+          "en": "Koh Kood Beach Resort",
+          "th": "เกาะกูด บีช รีสอร์ท"
+        },
+        "description": {
+          "en": "Mid-range beachfront bungalows with pool. Good balance of comfort and value. Helpful staff.",
+          "th": "บังกะโลริมหาดระดับกลาง มีสระว่ายน้ำ สมดุลความสะดวกสบายและคุ้มค่า พนักงานเป็นกันเอง"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "koh-kood-stay-3",
+        "name": {
+          "en": "Dusita Resort",
+          "th": "ดุสิตา รีสอร์ท"
+        },
+        "description": {
+          "en": "Budget-friendly fan bungalows near Klong Chao. Basic but clean. Good for backpackers.",
+          "th": "บังกะโลพัดลมราคาประหยัดใกล้คลองเจ้า พื้นฐานแต่สะอาด เหมาะสำหรับแบกเป้"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "do": [
+      {
+        "id": "koh-kood-do-1",
+        "name": {
+          "en": "Klong Chao Waterfall",
+          "th": "น้ำตกคลองเจ้า"
+        },
+        "description": {
+          "en": "Swim in a natural pool surrounded by jungle. Best visited in the morning when it's less crowded. Short hike from parking.",
+          "th": "ว่ายน้ำในสระธรรมชาติล้อมรอบด้วยป่า ดีที่สุดคือไปตอนเช้าที่คนน้อยกว่า เดินป่าสั้นๆ จากที่จอดรถ"
+        },
+        "price_range": "budget",
+        "map_link": "https://maps.google.com/?q=11.6612,102.5534"
+      },
+      {
+        "id": "koh-kood-do-2",
+        "name": {
+          "en": "Snorkeling at Ao Salad",
+          "th": "ดำน้ำตื้นที่อ่าวสลัด"
+        },
+        "description": {
+          "en": "Rent a longtail boat to explore coral reefs. Clear water, diverse marine life. Bring your own snorkel gear for better quality.",
+          "th": "เช่าเรือหางยาวสำรวจแนวปะการัง น้ำใส สัตว์ทะเลหลากหลาย นำอุปกรณ์ดำน้ำตื้นมาเองคุณภาพดีกว่า"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "koh-kood-do-3",
+        "name": {
+          "en": "Visit Ban Ao Yai Fishing Village",
+          "th": "เยี่ยมหมู่บ้านชาวประมงบ้านอ่าวใหญ่"
+        },
+        "description": {
+          "en": "Authentic fishing village on stilts. Great for photography in golden hour. Buy fresh seafood directly from fishermen.",
+          "th": "หมู่บ้านชาวประมงแท้บนเสา ถ่ายรูปสวยช่วงแสงทอง ซื้ออาหารทะเลสดจากชาวประมงโดยตรง"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "cafes": [
+      {
+        "id": "koh-kood-cafe-1",
+        "name": {
+          "en": "The Coffee Club Koh Kood",
+          "th": "เดอะ คอฟฟี่ คลับ เกาะกูด"
+        },
+        "description": {
+          "en": "Surprisingly good coffee for a remote island. Western breakfast available. Good WiFi.",
+          "th": "กาแฟดีเกินคาดสำหรับเกาะห่างไกล มีอาหารเช้าแบบตะวันตก WiFi ดี"
+        },
+        "price_range": "mid"
+      }
+    ],
+    "hidden_gems": [
+      {
+        "id": "koh-kood-gem-1",
+        "name": {
+          "en": "Huang Nam Keaw Waterfall",
+          "th": "น้ำตกหวังน้ำแก้ว"
+        },
+        "description": {
+          "en": "Locals-only waterfall rarely visited by tourists. Requires a short trek through rubber plantation. Ask resort staff for directions.",
+          "th": "น้ำตกที่คนท้องถิ่นเท่านั้นรู้ นักท่องเที่ยวไม่ค่อยมา ต้องเดินป่าผ่านสวนยาง ถามพนักงานรีสอร์ทเรื่องทาง"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Can be slippery after rain. Wear proper shoes.",
+          "th": "ลื่นหลังฝนตก สวมรองเท้าที่เหมาะสม"
+        }
+      }
+    ]
+  },
+  "transport_playbooks": [
+    {
+      "id": "koh-kood-transport-public",
+      "title": {
+        "en": "Public Transport (Van + Ferry)",
+        "th": "ขนส่งสาธารณะ (รถตู้ + เรือเฟอร์รี่)"
+      },
+      "type": "public",
+      "total_time": "6-7 hours",
+      "total_cost": "600-800 THB",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Van from Bangkok to Trat",
+            "th": "รถตู้จากกรุงเทพไปตราด"
+          },
+          "description": {
+            "en": "Depart from Ekkamai Bus Station. Vans leave hourly from 6am to 6pm. Book at counter or via 12Go Asia.",
+            "th": "ออกจากสถานีขนส่งเอกมัย รถตู้ออกทุกชั่วโมงตั้งแต่ 6 โมงเช้าถึง 6 โมงเย็น จองที่เคาน์เตอร์หรือผ่าน 12Go Asia"
+          },
+          "duration": "5 hours",
+          "cost": "300 THB",
+          "tips": {
+            "en": "Sit near front if prone to motion sickness. Bring snacks - only one rest stop.",
+            "th": "นั่งใกล้ด้านหน้าถ้าเมารถง่าย นำขนมมา - พักเดียว"
+          }
+        },
+        {
+          "order": 2,
+          "title": {
+            "en": "Transfer to Laem Sok Pier",
+            "th": "ต่อรถไปท่าเรือแหลมศอก"
+          },
+          "description": {
+            "en": "Songthaew (shared pickup) waiting at Trat station. Tell driver you're going to Koh Kood ferry.",
+            "th": "สองแถวรออยู่ที่สถานีตราด บอกคนขับว่าจะไปเรือเกาะกูด"
+          },
+          "duration": "30 minutes",
+          "cost": "50 THB"
+        },
+        {
+          "order": 3,
+          "title": {
+            "en": "Ferry to Koh Kood",
+            "th": "เรือเฟอร์รี่ไปเกาะกูด"
+          },
+          "description": {
+            "en": "Boonsiri or Koh Kood Princess ferry. Two departures daily: 12pm and 1pm. Arrives at Ao Salad pier.",
+            "th": "เรือบุญศิริหรือเจ้าหญิงเกาะกูด ออกวันละ 2 เที่ยว: เที่ยงและบ่ายโมง ถึงท่าเรืออ่าวสลัด"
+          },
+          "duration": "1.5 hours",
+          "cost": "350 THB",
+          "tips": {
+            "en": "Book ferry in advance during high season (Dec-Feb). Seas can be rough May-Oct.",
+            "th": "จองเรือล่วงหน้าช่วงไฮซีซั่น (ธ.ค.-ก.พ.) ทะเลคลื่นแรงช่วง พ.ค.-ต.ค."
+          }
+        }
+      ],
+      "last_mile": {
+        "en": "Most resorts offer free pickup from Ao Salad pier - confirm when booking. Otherwise, shared songthaew to main beaches costs 100-150 THB.",
+        "th": "รีสอร์ทส่วนใหญ่รับฟรีจากท่าเรืออ่าวสลัด - ยืนยันตอนจอง ไม่งั้นสองแถวร่วมไปหาดหลักราคา 100-150 บาท"
+      },
+      "buffer_recommendation": "+2 hours",
+      "pro_tips": [
+        {
+          "en": "Miss the last ferry? You'll need to stay overnight in Trat.",
+          "th": "พลาดเรือเที่ยวสุดท้าย? ต้องค้างคืนที่ตราด"
+        },
+        {
+          "en": "Combined van+ferry tickets available at Ekkamai - slightly cheaper and more convenient.",
+          "th": "มีตั๋วรวมรถตู้+เรือที่เอกมัย - ถูกกว่าเล็กน้อยและสะดวกกว่า"
+        }
+      ]
+    },
+    {
+      "id": "koh-kood-transport-private",
+      "title": {
+        "en": "Private Transfer + Speedboat",
+        "th": "รถรับส่งส่วนตัว + สปีดโบ๊ท"
+      },
+      "type": "private",
+      "total_time": "4-5 hours",
+      "total_cost": "4,000-6,000 THB",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Private car/van to Laem Sok",
+            "th": "รถยนต์/รถตู้ส่วนตัวไปแหลมศอก"
+          },
+          "description": {
+            "en": "Book through hotel or Grab. Comfortable, air-conditioned, direct to pier.",
+            "th": "จองผ่านโรงแรมหรือ Grab สะดวกสบาย แอร์เย็น ตรงไปท่าเรือ"
+          },
+          "duration": "4 hours",
+          "cost": "3,500-4,500 THB"
+        },
+        {
+          "order": 2,
+          "title": {
+            "en": "Speedboat to Koh Kood",
+            "th": "สปีดโบ๊ทไปเกาะกูด"
+          },
+          "description": {
+            "en": "Faster but bumpier than ferry. Multiple departures if you book private.",
+            "th": "เร็วกว่าแต่โยกมากกว่าเรือเฟอร์รี่ หลายเที่ยวถ้าจองส่วนตัว"
+          },
+          "duration": "45 minutes",
+          "cost": "500-800 THB"
+        }
+      ],
+      "last_mile": {
+        "en": "Speedboats can drop at different piers - arrange direct drop at your resort's beach if possible.",
+        "th": "สปีดโบ๊ทลงได้หลายท่า - จัดให้ลงหน้าหาดรีสอร์ทโดยตรงถ้าทำได้"
+      },
+      "buffer_recommendation": "+1 hour"
+    }
+  ],
+  "itineraries": ["koh-kood-2day-diving", "koh-kood-3day-chill"],
+  "contributor_id": "jane-expat-trat",
+  "last_updated": "2025-01-15",
+  "filters": {
+    "hobbies": ["diving", "beach", "nature", "photography"],
+    "vibes": ["chill", "secluded", "romantic"],
+    "distance_km": 350,
+    "difficulty": "moderate"
+  }
+}

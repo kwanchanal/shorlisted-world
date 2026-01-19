@@ -1,0 +1,247 @@
+{
+  "id": "khao-sok",
+  "slug": "khao-sok",
+  "name": {
+    "en": "Khao Sok National Park",
+    "th": "อุทยานแห่งชาติเขาสก",
+    "zh": "考索国家公园",
+    "fr": "Parc national de Khao Sok",
+    "ru": "Национальный парк Кхао Сок"
+  },
+  "tagline": {
+    "en": "Ancient rainforest older than the Amazon",
+    "th": "ป่าฝนโบราณเก่าแก่กว่าอเมซอน",
+    "zh": "比亚马逊还古老的雨林",
+    "fr": "Forêt tropicale ancienne plus vieille que l'Amazonie",
+    "ru": "Древний тропический лес старше Амазонки"
+  },
+  "hero_image": "/images/destinations/khao-sok.svg",
+  "overview": {
+    "en": "Khao Sok is home to some of the oldest evergreen rainforest in the world—older than the Amazon. This 739 sq km national park in southern Thailand features dramatic limestone karsts, Cheow Lan Lake, and one of the world's largest flowers, the Rafflesia.\n\nThe park sits conveniently between Phuket and Koh Samui, making it an easy jungle detour. Most visitors base themselves in the village outside the park entrance or stay overnight on floating rafthouses on the lake—an unforgettable experience.\n\nWildlife includes gibbons, hornbills, sun bears, and wild elephants (rarely seen). Night safaris and kayaking are popular activities. The rainy season (May-Nov) brings leeches but also fewer tourists and lush greenery.",
+    "th": "เขาสกเป็นบ้านของป่าดิบชื้นที่เก่าแก่ที่สุดในโลก—เก่าแก่กว่าอเมซอน อุทยานแห่งชาติ 739 ตร.กม. ในภาคใต้ของไทยมีหินปูนรูปร่างน่าทึ่ง ทะเลสาบเชี่ยวหลาน และดอกไม้ที่ใหญ่ที่สุดในโลก ดอกบัวผุด\n\nอุทยานตั้งอยู่สะดวกระหว่างภูเก็ตและเกาะสมุย ทำให้เป็นทางอ้อมเข้าป่าที่ง่าย นักท่องเที่ยวส่วนใหญ่พักในหมู่บ้านนอกทางเข้าอุทยานหรือค้างคืนบนแพลอยน้ำบนทะเลสาบ—ประสบการณ์ที่ลืมไม่ลง"
+  },
+  "facts": {
+    "door_to_door_time": "3-4 hours from Phuket/Surat Thani",
+    "transport_type": "Bus / Van",
+    "daily_budget": "1,000-2,500 THB",
+    "best_season": "Dec-Apr (dry season)",
+    "languages": ["Thai", "English (tourism areas)"]
+  },
+  "shortlists": {
+    "eat": [
+      {
+        "id": "khao-sok-eat-1",
+        "name": {
+          "en": "Morning Mist Restaurant",
+          "th": "ร้านหมอกเช้า"
+        },
+        "description": {
+          "en": "Popular spot for Thai food and Western breakfast. Overlooks the river. Good coffee.",
+          "th": "ร้านยอดนิยมสำหรับอาหารไทยและอาหารเช้าตะวันตก วิวแม่น้ำ กาแฟดี"
+        },
+        "price_range": "budget"
+      },
+      {
+        "id": "khao-sok-eat-2",
+        "name": {
+          "en": "Pawn's Restaurant",
+          "th": "ร้านพ้นส์"
+        },
+        "description": {
+          "en": "Family-run Thai restaurant with excellent green curry. Friendly service, fair prices.",
+          "th": "ร้านอาหารไทยครอบครัว แกงเขียวหวานอร่อย บริการเป็นมิตร ราคายุติธรรม"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "stay": [
+      {
+        "id": "khao-sok-stay-1",
+        "name": {
+          "en": "500 Rai Floating Resort (Lake)",
+          "th": "500 ไร่ รีสอร์ทลอยน้ำ"
+        },
+        "description": {
+          "en": "Floating bungalows on Cheow Lan Lake. All-inclusive packages with activities. Stunning setting.",
+          "th": "บังกะโลลอยน้ำบนทะเลสาบเชี่ยวหลาน แพ็คเกจรวมทุกอย่างพร้อมกิจกรรม วิวสวยมาก"
+        },
+        "price_range": "high",
+        "watch_out": {
+          "en": "No electricity from 10pm-6am. Bring headlamp. Limited phone signal.",
+          "th": "ไม่มีไฟฟ้า 22.00-06.00 น. นำไฟฉายคาดหัวมา สัญญาณโทรศัพท์จำกัด"
+        }
+      },
+      {
+        "id": "khao-sok-stay-2",
+        "name": {
+          "en": "Khao Sok Riverside Cottages",
+          "th": "เขาสก ริเวอร์ไซด์ คอทเทจ"
+        },
+        "description": {
+          "en": "Comfortable riverside bungalows near park entrance. Pool, restaurant, tour desk. Good value.",
+          "th": "บังกะโลริมแม่น้ำสะดวกสบายใกล้ทางเข้าอุทยาน สระว่ายน้ำ ร้านอาหาร โต๊ะทัวร์ คุ้มค่า"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "khao-sok-stay-3",
+        "name": {
+          "en": "Art's Riverview Lodge",
+          "th": "อาร์ท ริเวอร์วิว ลอดจ์"
+        },
+        "description": {
+          "en": "Budget treehouse-style rooms in the jungle. Basic but atmospheric. Good for solo travelers.",
+          "th": "ห้องพักสไตล์บ้านต้นไม้ราคาประหยัดในป่า พื้นฐานแต่มีบรรยากาศ ดีสำหรับนักเดินทางคนเดียว"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "do": [
+      {
+        "id": "khao-sok-do-1",
+        "name": {
+          "en": "Cheow Lan Lake Day Trip",
+          "th": "ทริปวันเดียวทะเลสาบเชี่ยวหลาน"
+        },
+        "description": {
+          "en": "Longtail boat tour through limestone karsts. Swimming, kayaking, cave exploration. Full day tour essential.",
+          "th": "ทัวร์เรือหางยาวผ่านหินปูน ว่ายน้ำ พายเรือคายัค สำรวจถ้ำ ทัวร์เต็มวันจำเป็น"
+        },
+        "price_range": "mid",
+        "watch_out": {
+          "en": "Book the 2-day/1-night lake stay if possible—the lake at sunrise is magical.",
+          "th": "จอง 2 วัน 1 คืนถ้าทำได้—ทะเลสาบตอนพระอาทิตย์ขึ้นมหัศจรรย์"
+        }
+      },
+      {
+        "id": "khao-sok-do-2",
+        "name": {
+          "en": "Night Safari",
+          "th": "ซาฟารีกลางคืน"
+        },
+        "description": {
+          "en": "Guided walk to spot nocturnal wildlife. Best chance to see civets, slow loris, and tarantulas.",
+          "th": "เดินนำเที่ยวดูสัตว์กลางคืน โอกาสดีที่สุดเห็นชะมด ลิงลม และแมงมุมทารันทูลา"
+        },
+        "price_range": "budget"
+      },
+      {
+        "id": "khao-sok-do-3",
+        "name": {
+          "en": "Jungle Trekking",
+          "th": "เดินป่า"
+        },
+        "description": {
+          "en": "Half-day to multi-day treks with local guides. See giant trees, wildlife, and waterfalls. Guide required.",
+          "th": "เดินป่าครึ่งวันถึงหลายวันกับไกด์ท้องถิ่น ดูต้นไม้ยักษ์ สัตว์ป่า และน้ำตก ต้องมีไกด์"
+        },
+        "price_range": "mid"
+      },
+      {
+        "id": "khao-sok-do-4",
+        "name": {
+          "en": "River Kayaking",
+          "th": "พายคายัคในแม่น้ำ"
+        },
+        "description": {
+          "en": "Peaceful paddle through the jungle. Good for wildlife spotting. Half-day trips available.",
+          "th": "พายเรือสงบผ่านป่า ดีสำหรับดูสัตว์ป่า ทริปครึ่งวันมี"
+        },
+        "price_range": "budget"
+      }
+    ],
+    "hidden_gems": [
+      {
+        "id": "khao-sok-gem-1",
+        "name": {
+          "en": "Rafflesia Bloom Season (Jan-Feb)",
+          "th": "ฤดูบัวผุดบาน (ม.ค.-ก.พ.)"
+        },
+        "description": {
+          "en": "The world's largest flower blooms briefly in Khao Sok. Rangers track locations. Ask at park office.",
+          "th": "ดอกไม้ที่ใหญ่ที่สุดในโลกบานช่วงสั้นๆ ในเขาสก เจ้าหน้าที่ติดตามตำแหน่ง ถามที่สำนักงานอุทยาน"
+        },
+        "price_range": "budget",
+        "watch_out": {
+          "en": "Blooms last only 4-5 days. Timing is luck. Worth asking even outside peak season.",
+          "th": "ดอกบานแค่ 4-5 วัน ต้องดวง ลองถามแม้นอกฤดู"
+        }
+      }
+    ]
+  },
+  "transport_playbooks": [
+    {
+      "id": "khao-sok-transport-phuket",
+      "title": {
+        "en": "From Phuket",
+        "th": "จากภูเก็ต"
+      },
+      "type": "public",
+      "total_time": "3-4 hours",
+      "total_cost": "300-400 THB",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Minivan from Phuket Town",
+            "th": "รถตู้จากตัวเมืองภูเก็ต"
+          },
+          "description": {
+            "en": "Minivans depart from Phuket Bus Terminal 2. Morning departures around 8am and 11am. Book through guesthouse or at terminal.",
+            "th": "รถตู้ออกจากสถานีขนส่งภูเก็ต 2 รอบเช้า 8 โมงและ 11 โมง จองผ่านเกสต์เฮาส์หรือที่สถานี"
+          },
+          "duration": "3-4 hours",
+          "cost": "300-400 THB",
+          "tips": {
+            "en": "Most vans drop directly at guesthouses in Khao Sok village.",
+            "th": "รถตู้ส่วนใหญ่ส่งถึงเกสต์เฮาส์ในหมู่บ้านเขาสกโดยตรง"
+          }
+        }
+      ],
+      "last_mile": {
+        "en": "Village is small and walkable. Guesthouses can arrange motorbike rental (250-300 THB/day) for exploring.",
+        "th": "หมู่บ้านเล็กเดินได้ เกสต์เฮาส์จัดหาเช่ามอเตอร์ไซค์ (250-300 บาท/วัน) สำหรับสำรวจ"
+      },
+      "buffer_recommendation": "+1 hour"
+    },
+    {
+      "id": "khao-sok-transport-surat",
+      "title": {
+        "en": "From Surat Thani (Airport/Train)",
+        "th": "จากสุราษฎร์ธานี (สนามบิน/รถไฟ)"
+      },
+      "type": "mixed",
+      "total_time": "2-3 hours",
+      "total_cost": "200-300 THB",
+      "steps": [
+        {
+          "order": 1,
+          "title": {
+            "en": "Bus/Van from Surat Thani",
+            "th": "รถบัส/รถตู้จากสุราษฎร์ธานี"
+          },
+          "description": {
+            "en": "Regular buses from Surat Thani Bus Terminal heading to Takua Pa pass Khao Sok. Tell driver your stop.",
+            "th": "รถบัสประจำจากสถานีขนส่งสุราษฎร์ธานีไปตะกั่วป่าผ่านเขาสก บอกคนขับจุดลง"
+          },
+          "duration": "2-2.5 hours",
+          "cost": "150-200 THB"
+        }
+      ],
+      "last_mile": {
+        "en": "Bus drops on main road. Walk 1km to village or arrange pickup with guesthouse.",
+        "th": "รถบัสส่งที่ถนนใหญ่ เดิน 1 กม. เข้าหมู่บ้านหรือจัดรับกับเกสต์เฮาส์"
+      },
+      "buffer_recommendation": "+1 hour"
+    }
+  ],
+  "itineraries": ["khao-sok-2day-jungle"],
+  "contributor_id": "somchai-surat",
+  "last_updated": "2025-01-12",
+  "filters": {
+    "hobbies": ["hiking", "nature", "wildlife", "photography", "kayaking"],
+    "vibes": ["adventure", "nature", "secluded"],
+    "distance_km": 150,
+    "difficulty": "moderate"
+  }
+}

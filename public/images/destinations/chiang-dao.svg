@@ -1,0 +1,33 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFB347"/>
+      <stop offset="50%" style="stop-color:#FFCC80"/>
+      <stop offset="100%" style="stop-color:#FFF8E7"/>
+    </linearGradient>
+    <linearGradient id="mountain1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A7C59"/>
+      <stop offset="100%" style="stop-color:#2D5A3D"/>
+    </linearGradient>
+    <linearGradient id="mountain2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B8E6B"/>
+      <stop offset="100%" style="stop-color:#4A7C59"/>
+    </linearGradient>
+  </defs>
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#sky2)"/>
+  <!-- Back mountains -->
+  <polygon points="0,400 200,200 400,350 500,180 700,300 800,250 800,600 0,600" fill="url(#mountain2)" opacity="0.7"/>
+  <!-- Front mountain (Doi Chiang Dao) -->
+  <polygon points="100,600 400,150 700,600" fill="url(#mountain1)"/>
+  <!-- Mist layers -->
+  <ellipse cx="400" cy="450" rx="600" ry="50" fill="white" opacity="0.3"/>
+  <ellipse cx="300" cy="500" rx="500" ry="40" fill="white" opacity="0.4"/>
+  <!-- Rice terraces hint -->
+  <path d="M50,550 Q200,520 350,550 Q500,520 650,550 Q750,530 800,550 L800,600 L0,600 Z" fill="#7CB342" opacity="0.6"/>
+  <!-- Sun -->
+  <circle cx="600" cy="100" r="60" fill="#FF8C00" opacity="0.8"/>
+  <!-- Text -->
+  <text x="400" y="520" font-family="Arial, sans-serif" font-size="48" fill="white" text-anchor="middle" font-weight="bold" stroke="#2D5A3D" stroke-width="2">Chiang Dao</text>
+  <text x="400" y="565" font-family="Arial, sans-serif" font-size="24" fill="white" text-anchor="middle" stroke="#2D5A3D" stroke-width="1">เชียงดาว</text>
+</svg>

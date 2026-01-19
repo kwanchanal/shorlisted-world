@@ -1,0 +1,20 @@
+{
+  "id": "jane-expat-trat",
+  "name": "Jane Mitchell",
+  "photo": "/images/contributors/jane-expat-trat.svg",
+  "bio": {
+    "en": "British expat who fell in love with Thailand's eastern islands and never left. After 8 years living in Trat Province, I've explored every corner of Koh Kood, Koh Mak, and Koh Chang—often with a dive mask and fins.\n\nI work remotely as a content strategist and spend my free time diving, photographing underwater life, and hunting down the best local seafood spots. My guides focus on practical logistics (I've made every transport mistake so you don't have to) and authentic local experiences.\n\nI believe the best travel advice comes from people who actually live there. That's what I aim to share.",
+    "th": "ชาวอังกฤษที่หลงรักหมู่เกาะตะวันออกของไทยและไม่เคยจากไป หลังจาก 8 ปีที่อยู่จังหวัดตราด ฉันสำรวจทุกมุมของเกาะกูด เกาะหมาก และเกาะช้าง—มักจะพร้อมหน้ากากดำน้ำและตีนกบ\n\nฉันทำงานทางไกลเป็นนักวางกลยุทธ์เนื้อหาและใช้เวลาว่างดำน้ำ ถ่ายรูปใต้น้ำ และตามหาร้านอาหารทะเลท้องถิ่นที่ดีที่สุด คู่มือของฉันเน้นการเดินทางจริง (ฉันทำผิดพลาดทุกอย่างเรื่องการเดินทางเพื่อที่คุณจะได้ไม่ต้อง) และประสบการณ์ท้องถิ่นแท้จริง"
+  },
+  "years_local": 8,
+  "specialties": ["diving", "island hopping", "seafood"],
+  "coverage_areas": ["Koh Kood", "Koh Mak", "Koh Chang", "Trat"],
+  "style_tags": ["underwater", "slow travel", "local food", "budget-conscious"],
+  "contributed_destinations": ["koh-kood"],
+  "social": [
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/janetrat"
+    }
+  ]
+}

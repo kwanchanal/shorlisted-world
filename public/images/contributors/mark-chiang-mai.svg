@@ -1,0 +1,18 @@
+<svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6B8E23"/>
+      <stop offset="100%" style="stop-color:#556B2F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="100" fill="url(#bg3)"/>
+  <circle cx="100" cy="85" r="40" fill="#FAEBD7"/>
+  <ellipse cx="100" cy="160" rx="50" ry="40" fill="#FAEBD7"/>
+  <path d="M60,50 Q100,40 140,50 Q135,70 130,75 Q100,60 70,75 Q65,70 60,50" fill="#8B4513"/>
+  <rect x="55" y="55" width="15" height="25" fill="#8B4513"/>
+  <rect x="130" y="55" width="15" height="25" fill="#8B4513"/>
+  <circle cx="85" cy="80" r="5" fill="#333"/>
+  <circle cx="115" cy="80" r="5" fill="#333"/>
+  <path d="M90,100 Q100,110 110,100" stroke="#333" stroke-width="2" fill="none"/>
+  <text x="100" y="190" font-family="Arial" font-size="12" fill="white" text-anchor="middle">Mark</text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "id": "mark-chiang-mai",
+  "name": "Mark Thompson",
+  "photo": "/images/contributors/mark-chiang-mai.svg",
+  "bio": {
+    "en": "American photographer and hiking enthusiast who traded California for Chiang Mai 6 years ago. What started as a sabbatical became permanent when I discovered northern Thailand's mountains, coffee culture, and impossibly friendly people.\n\nI specialize in off-the-beaten-path trekking and have hiked every major peak in the north. When not on trails, you'll find me in specialty coffee shops or exploring hill tribe villages with my camera.\n\nMy guides emphasize responsible tourism and supporting local communities. I believe travelers have a duty to leave places better than they found them.",
+    "th": "ช่างภาพและนักเดินป่าชาวอเมริกันที่แลกแคลิฟอร์เนียกับเชียงใหม่เมื่อ 6 ปีก่อน สิ่งที่เริ่มเป็นปีลาพักผ่อนกลายเป็นถาวรเมื่อค้นพบภูเขาทางเหนือของไทย วัฒนธรรมกาแฟ และคนที่เป็นมิตรเหลือเชื่อ\n\nผมเชี่ยวชาญเส้นทางเดินป่านอกเส้นทางและเดินขึ้นทุกยอดเขาหลักในภาคเหนือ ตอนไม่อยู่บนเส้นทาง คุณจะเจอผมในร้านกาแฟพิเศษหรือสำรวจหมู่บ้านชาวเขาพร้อมกล้อง"
+  },
+  "years_local": 6,
+  "specialties": ["trekking", "photography", "coffee"],
+  "coverage_areas": ["Chiang Dao", "Doi Inthanon", "Mae Hong Son", "Pai"],
+  "style_tags": ["hiking", "photography", "coffee culture", "responsible travel"],
+  "contributed_destinations": ["chiang-dao"],
+  "social": [
+    {
+      "platform": "Instagram",
+      "url": "https://instagram.com/markinnorthernthailand"
+    },
+    {
+      "platform": "Website",
+      "url": "https://markthompsonphoto.com"
+    }
+  ]
+}

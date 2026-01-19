@@ -1,0 +1,184 @@
+{
+  "id": "khao-sok-2day-jungle",
+  "destination_id": "khao-sok",
+  "title": {
+    "en": "2-Day Jungle & Lake Adventure",
+    "th": "2 วัน ผจญภัยป่าและทะเลสาบ"
+  },
+  "description": {
+    "en": "Experience Khao Sok's ancient rainforest and stunning Cheow Lan Lake with jungle trekking, kayaking, and floating rafthouses.",
+    "th": "สัมผัสป่าฝนโบราณเขาสกและทะเลสาบเชี่ยวหลานที่สวยงามด้วยเดินป่า พายเรือคายัค และแพลอยน้ำ"
+  },
+  "duration_days": 2,
+  "difficulty": "moderate",
+  "budget_band": "1,500-3,000 THB/day",
+  "hobbies": ["hiking", "nature", "wildlife", "kayaking"],
+  "days": [
+    {
+      "day": 1,
+      "title": {
+        "en": "Jungle Trekking & Night Safari",
+        "th": "เดินป่าและซาฟารีกลางคืน"
+      },
+      "activities": [
+        {
+          "time": "07:00 - 08:00",
+          "title": {
+            "en": "Early Breakfast",
+            "th": "อาหารเช้าเช้า"
+          },
+          "description": {
+            "en": "Fuel up for the trek. Most guesthouses include breakfast.",
+            "th": "เติมพลังสำหรับเดินป่า เกสต์เฮาส์ส่วนใหญ่รวมอาหารเช้า"
+          }
+        },
+        {
+          "time": "08:30 - 12:30",
+          "title": {
+            "en": "Morning Jungle Trek",
+            "th": "เดินป่าตอนเช้า"
+          },
+          "description": {
+            "en": "Half-day guided trek through ancient rainforest. See giant trees, lianas, and hopefully some wildlife. Guide required.",
+            "th": "เดินป่าครึ่งวันพร้อมไกด์ผ่านป่าฝนโบราณ ดูต้นไม้ยักษ์ เถาวัลย์ และหวังว่าจะเจอสัตว์ป่า ต้องมีไกด์"
+          },
+          "price_estimate": "800-1,200 THB",
+          "warnings": [
+            {
+              "en": "Bring water, insect repellent, and long pants. Leeches possible in rainy season.",
+              "th": "นำน้ำ ยาไล่แมลง และกางเกงขายาว ระวังทากหน้าฝน"
+            }
+          ]
+        },
+        {
+          "time": "13:00 - 14:00",
+          "title": {
+            "en": "Lunch at Pawn's Restaurant",
+            "th": "มื้อกลางวันที่ร้านพ้นส์"
+          },
+          "description": {
+            "en": "Family-run Thai restaurant with excellent green curry. Rest and recharge.",
+            "th": "ร้านอาหารไทยครอบครัว แกงเขียวหวานอร่อย พักผ่อนเติมพลัง"
+          },
+          "price_estimate": "100-200 THB"
+        },
+        {
+          "time": "14:30 - 16:30",
+          "title": {
+            "en": "River Kayaking",
+            "th": "พายคายัคในแม่น้ำ"
+          },
+          "description": {
+            "en": "Peaceful paddle through the jungle on Sok River. Good chance to spot kingfishers and water monitors.",
+            "th": "พายเรือสงบผ่านป่าบนแม่น้ำสก โอกาสดีเจอนกกระเต็นและตะกวด"
+          },
+          "price_estimate": "500-800 THB"
+        },
+        {
+          "time": "17:00 - 18:30",
+          "title": {
+            "en": "Rest & Dinner",
+            "th": "พักผ่อนและอาหารเย็น"
+          },
+          "description": {
+            "en": "Relax before night safari. Eat early and light.",
+            "th": "พักก่อนซาฟารีกลางคืน กินเร็วและเบาๆ"
+          },
+          "price_estimate": "150-250 THB"
+        },
+        {
+          "time": "19:00 - 21:30",
+          "title": {
+            "en": "Night Safari",
+            "th": "ซาฟารีกลางคืน"
+          },
+          "description": {
+            "en": "Guided night walk to spot nocturnal wildlife. Best chance to see civets, slow loris, and tarantulas.",
+            "th": "เดินกลางคืนพร้อมไกด์ดูสัตว์ออกหากิน โอกาสดีที่สุดเจอชะมด ลิงลม และแมงมุมทารันทูลา"
+          },
+          "price_estimate": "500-700 THB"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": {
+        "en": "Cheow Lan Lake",
+        "th": "ทะเลสาบเชี่ยวหลาน"
+      },
+      "activities": [
+        {
+          "time": "07:00 - 07:30",
+          "title": {
+            "en": "Early Start",
+            "th": "ออกเดินทางเช้า"
+          },
+          "description": {
+            "en": "Quick breakfast. Lake tours start early for the best experience.",
+            "th": "อาหารเช้าเร็วๆ ทัวร์ทะเลสาบเริ่มเช้าเพื่อประสบการณ์ที่ดีที่สุด"
+          }
+        },
+        {
+          "time": "08:00 - 09:00",
+          "title": {
+            "en": "Transfer to Ratchaprapha Dam",
+            "th": "เดินทางไปเขื่อนรัชประภา"
+          },
+          "description": {
+            "en": "Van ride to the dam. Most tours include this transfer.",
+            "th": "รถตู้ไปเขื่อน ทัวร์ส่วนใหญ่รวมการเดินทางนี้"
+          }
+        },
+        {
+          "time": "09:00 - 12:00",
+          "title": {
+            "en": "Longtail Boat Tour",
+            "th": "ทัวร์เรือหางยาว"
+          },
+          "description": {
+            "en": "Cruise through limestone karsts. Swimming stops, cave exploration. Stunning scenery.",
+            "th": "ล่องเรือผ่านหินปูน จอดว่ายน้ำ สำรวจถ้ำ ทิวทัศน์สวยมาก"
+          },
+          "price_estimate": "1,500-2,500 THB (full day tour)",
+          "map_link": "https://maps.google.com/?q=8.9567,98.8234"
+        },
+        {
+          "time": "12:00 - 13:00",
+          "title": {
+            "en": "Lunch at Floating Restaurant",
+            "th": "มื้อกลางวันที่ร้านลอยน้ำ"
+          },
+          "description": {
+            "en": "Thai food served on the lake. Usually included in tour package.",
+            "th": "อาหารไทยเสิร์ฟบนทะเลสาบ ปกติรวมในแพ็คเกจทัวร์"
+          },
+          "price_estimate": "Included in tour"
+        },
+        {
+          "time": "13:30 - 15:30",
+          "title": {
+            "en": "Cave Kayaking",
+            "th": "พายคายัคเข้าถ้ำ"
+          },
+          "description": {
+            "en": "Paddle into caves and explore hidden lagoons. Magical experience.",
+            "th": "พายเข้าถ้ำและสำรวจทะเลสาบลับ ประสบการณ์มหัศจรรย์"
+          },
+          "price_estimate": "Included in tour"
+        },
+        {
+          "time": "16:00 - 17:30",
+          "title": {
+            "en": "Return Journey",
+            "th": "เดินทางกลับ"
+          },
+          "description": {
+            "en": "Boat back to dam, then van to village or onward to next destination.",
+            "th": "เรือกลับเขื่อน แล้วรถตู้ไปหมู่บ้านหรือต่อไปจุดหมายต่อไป"
+          }
+        }
+      ]
+    }
+  ],
+  "contributor_id": "somchai-surat"
+}

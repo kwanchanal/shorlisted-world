@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "destinations": "Destinations",
+    "about": "À propos",
+    "contribute": "Contribuer"
+  },
+  "home": {
+    "hero": {
+      "tagline": "Listes (pas si) secrètes des locaux",
+      "headline": "Sélections de voyage d'amis locaux",
+      "subheadline": "Des conseils locaux, comme un ami qui recommande—pour rendre l'exploration des endroits lointains plus facile et amusante.",
+      "subheadline_short": "Rapprocher les endroits lointains.",
+      "cta_primary": "Explorer les Destinations",
+      "cta_secondary": "Comment ça marche"
+    },
+    "friend_note": {
+      "title": "Un mot d'un ami local",
+      "content": "\"Salut ! Je sais que tu prépares un voyage. Oublie les pièges à touristes—voici où je vais vraiment. Les prix sont réels, les temps incluent une marge, et j'ai marqué ce qu'il faut éviter.\""
+    },
+    "how_it_works": {
+      "title": "Comment fonctionne ShortListed",
+      "step1_title": "Sélectionné par des locaux",
+      "step1_desc": "Chaque recommandation vient de quelqu'un qui y vit ou qui s'y rend régulièrement",
+      "step2_title": "Logistique réelle",
+      "step2_desc": "Temps porte-à-porte, prix honnêtes et guides de transport qui fonctionnent vraiment",
+      "step3_title": "Pas de blabla",
+      "step3_desc": "Phrases courtes. Infos pratiques. Ce qu'il faut faire et éviter."
+    },
+    "featured": {
+      "title": "Destinations en vedette",
+      "view_all": "Voir toutes les destinations"
+    },
+    "contributors": {
+      "title": "Experts Locaux",
+      "subtitle": "Rencontrez les locaux qui y vivent, connaissent les secrets et partagent leurs expériences authentiques avec vous.",
+      "view_all": "Voir tous les experts"
+    }
+  },
+  "destinations": {
+    "title": "Destinations",
+    "search_placeholder": "Rechercher des destinations...",
+    "filters": {
+      "hobbies": "Loisirs",
+      "vibes": "Ambiances",
+      "distance": "Distance",
+      "difficulty": "Difficulté"
+    },
+    "card": {
+      "view_details": "Voir les détails",
+      "from_bangkok": "de Bangkok"
+    },
+    "no_results": "Aucune destination ne correspond à vos filtres",
+    "clear_filters": "Effacer les filtres"
+  },
+  "destination": {
+    "overview": "Aperçu",
+    "quick_facts": "Infos rapides",
+    "door_to_door": "Temps porte-à-porte",
+    "transport_type": "Type de transport",
+    "daily_budget": "Budget journalier",
+    "best_season": "Meilleure saison",
+    "languages": "Langues",
+    "shortlists": {
+      "title": "Listes",
+      "eat": "Manger",
+      "stay": "Dormir",
+      "do": "Faire",
+      "cafes": "Cafés",
+      "hidden_gems": "Trésors cachés"
+    },
+    "transport": {
+      "title": "Guides de transport",
+      "view_guide": "Voir le guide complet"
+    },
+    "itineraries": {
+      "title": "Itinéraires",
+      "days": "{count, plural, =1 {1 jour} other {# jours}}",
+      "view": "Voir l'itinéraire"
+    },
+    "contributor": {
+      "title": "Expert local",
+      "last_updated": "Dernière mise à jour",
+      "view_profile": "Voir le profil"
+    },
+    "price_range": {
+      "budget": "Économique",
+      "mid": "Moyen",
+      "high": "Haut de gamme"
+    },
+    "watch_out": "Attention"
+  },
+  "itinerary": {
+    "duration": "Durée",
+    "difficulty": "Difficulté",
+    "budget": "Budget",
+    "day": "Jour {number}",
+    "warnings": "À noter",
+    "map_link": "Voir sur la carte",
+    "related": "Itinéraires associés",
+    "download": "Télécharger PDF",
+    "share": "Partager"
+  },
+  "transport": {
+    "overview": "Aperçu du trajet",
+    "options": "Options de transport",
+    "step_by_step": "Guide étape par étape",
+    "last_mile": "Conseils dernière étape",
+    "timing": "Horaires et marges",
+    "cost": "Détail des coûts",
+    "pro_tips": "Conseils pro"
+  },
+  "contributor": {
+    "about": "À propos",
+    "expertise": "Expertise",
+    "coverage": "Zones couvertes",
+    "style": "Style de voyage",
+    "contributions": "Contributions",
+    "years_local": "{count, plural, =1 {1 an} other {# ans}} d'expérience locale"
+  },
+  "footer": {
+    "tagline": "Rapprocher les endroits lointains.",
+    "explore": "Explorer",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "disclaimer": "Avertissement sur les prix",
+    "copyright": "© {year} ShortListed.World. Tous droits réservés."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "back": "Retour",
+    "share": "Partager",
+    "save": "Sauvegarder",
+    "thb": "THB"
+  },
+  "ai": {
+    "placeholder": "Où voulez-vous voyager? Demandez-moi...",
+    "voice_input": "Recherche vocale",
+    "greeting": "Bonjour! Où aimeriez-vous aller aujourd'hui?",
+    "typing": "Recherche en cours...",
+    "quick_actions": {
+      "beach": "Plage",
+      "mountain": "Montagne",
+      "food": "Gastronomie",
+      "explore": "Explorer",
+      "surprise": "Surprenez-moi"
+    },
+    "suggestions": {
+      "weekend": "Escapade week-end près de Bangkok",
+      "family": "Voyages en famille",
+      "budget": "Voyage économique"
+    }
+  }
+}

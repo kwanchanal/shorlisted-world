@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "destinations": "目的地",
+    "about": "关于我们",
+    "contribute": "贡献内容"
+  },
+  "home": {
+    "hero": {
+      "tagline": "来自当地人的(不那么)秘密清单",
+      "headline": "当地朋友的旅行精选",
+      "subheadline": "当地小贴士，像朋友推荐一样——让探索远方变得更轻松有趣。",
+      "subheadline_short": "让远方变得更近。",
+      "cta_primary": "探索目的地",
+      "cta_secondary": "工作原理"
+    },
+    "friend_note": {
+      "title": "来自当地朋友的留言",
+      "content": "\"嘿！我知道你在计划旅行。忘掉那些游客陷阱吧——这是我真正会去的地方。价格是真实的，时间包含缓冲，我还标记了要避免的事情。\""
+    },
+    "how_it_works": {
+      "title": "ShortListed 如何运作",
+      "step1_title": "当地人精选",
+      "step1_desc": "每个推荐都来自真正住在那里或经常去的人",
+      "step2_title": "真实物流信息",
+      "step2_desc": "门到门时间、真实价格参考和实用的交通指南",
+      "step3_title": "没有废话",
+      "step3_desc": "简短句子。实用信息。该做什么和该避免什么。"
+    },
+    "featured": {
+      "title": "精选目的地",
+      "view_all": "查看所有目的地"
+    },
+    "contributors": {
+      "title": "当地专家",
+      "subtitle": "认识那些真正生活在那里、了解秘密、与您分享真实体验的当地人。",
+      "view_all": "查看所有专家"
+    }
+  },
+  "destinations": {
+    "title": "目的地",
+    "search_placeholder": "搜索目的地...",
+    "filters": {
+      "hobbies": "爱好",
+      "vibes": "氛围",
+      "distance": "距离",
+      "difficulty": "难度"
+    },
+    "card": {
+      "view_details": "查看详情",
+      "from_bangkok": "距曼谷"
+    },
+    "no_results": "没有符合筛选条件的目的地",
+    "clear_filters": "清除筛选"
+  },
+  "destination": {
+    "overview": "概述",
+    "quick_facts": "快速信息",
+    "door_to_door": "门到门时间",
+    "transport_type": "交通类型",
+    "daily_budget": "每日预算",
+    "best_season": "最佳季节",
+    "languages": "语言",
+    "shortlists": {
+      "title": "精选列表",
+      "eat": "美食",
+      "stay": "住宿",
+      "do": "活动",
+      "cafes": "咖啡馆",
+      "hidden_gems": "隐藏宝藏"
+    },
+    "transport": {
+      "title": "交通指南",
+      "view_guide": "查看完整指南"
+    },
+    "itineraries": {
+      "title": "行程",
+      "days": "{count, plural, =1 {1天} other {#天}}",
+      "view": "查看行程"
+    },
+    "contributor": {
+      "title": "当地专家",
+      "last_updated": "最后更新",
+      "view_profile": "查看资料"
+    },
+    "price_range": {
+      "budget": "经济型",
+      "mid": "中档",
+      "high": "高端"
+    },
+    "watch_out": "注意事项"
+  },
+  "itinerary": {
+    "duration": "时长",
+    "difficulty": "难度",
+    "budget": "预算",
+    "day": "第{number}天",
+    "warnings": "注意",
+    "map_link": "在地图上查看",
+    "related": "相关行程",
+    "download": "下载PDF",
+    "share": "分享"
+  },
+  "transport": {
+    "overview": "路线概述",
+    "options": "交通选项",
+    "step_by_step": "分步指南",
+    "last_mile": "最后一程提示",
+    "timing": "时间和缓冲",
+    "cost": "费用明细",
+    "pro_tips": "专业提示"
+  },
+  "contributor": {
+    "about": "关于",
+    "expertise": "专长",
+    "coverage": "覆盖区域",
+    "style": "旅行风格",
+    "contributions": "贡献",
+    "years_local": "{count}年当地经验"
+  },
+  "footer": {
+    "tagline": "让远方变得更近。",
+    "explore": "探索",
+    "company": "公司",
+    "legal": "法律",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "disclaimer": "价格免责声明",
+    "copyright": "© {year} ShortListed.World 版权所有"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出错了",
+    "back": "返回",
+    "share": "分享",
+    "save": "保存",
+    "thb": "泰铢"
+  },
+  "ai": {
+    "placeholder": "想去哪里旅行？直接问我...",
+    "voice_input": "语音搜索",
+    "greeting": "你好！今天想去哪里玩？",
+    "typing": "搜索中...",
+    "quick_actions": {
+      "beach": "海滩",
+      "mountain": "山",
+      "food": "美食",
+      "explore": "探索",
+      "surprise": "随便推荐"
+    },
+    "suggestions": {
+      "weekend": "曼谷周边周末游",
+      "family": "亲子游",
+      "budget": "经济游"
+    }
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "id": "koh-kood-3day-chill",
+  "destination_id": "koh-kood",
+  "title": {
+    "en": "3-Day Relaxation & Nature",
+    "th": "3 วัน พักผ่อนและธรรมชาติ"
+  },
+  "description": {
+    "en": "Slow-paced itinerary focused on beaches, waterfalls, and local village life. Perfect for those seeking digital detox.",
+    "th": "แผนการเดินทางช้าๆ เน้นชายหาด น้ำตก และวิถีชีวิตหมู่บ้าน เหมาะสำหรับคนอยากหยุดพักจากดิจิทัล"
+  },
+  "duration_days": 3,
+  "difficulty": "easy",
+  "budget_band": "1,500-2,500 THB/day",
+  "hobbies": ["beach", "nature", "photography"],
+  "days": [
+    {
+      "day": 1,
+      "title": {
+        "en": "Arrival & Beach",
+        "th": "เดินทางถึง & ชายหาด"
+      },
+      "activities": [
+        {
+          "time": "08:00 - 13:30",
+          "title": {
+            "en": "Journey to Koh Kood",
+            "th": "เดินทางไปเกาะกูด"
+          },
+          "description": {
+            "en": "Ferry from Laem Sok pier. Book in advance during high season.",
+            "th": "เรือเฟอร์รี่จากท่าเรือแหลมศอก จองล่วงหน้าช่วงไฮซีซั่น"
+          },
+          "price_estimate": "350 THB"
+        },
+        {
+          "time": "14:00 - 15:00",
+          "title": {
+            "en": "Check-in",
+            "th": "เช็คอิน"
+          },
+          "description": {
+            "en": "Settle into your bungalow. Ask about motorbike rental for tomorrow.",
+            "th": "เก็บของในบังกะโล ถามเรื่องเช่ามอเตอร์ไซค์สำหรับพรุ่งนี้"
+          }
+        },
+        {
+          "time": "15:30 - 18:00",
+          "title": {
+            "en": "Klong Chao Beach",
+            "th": "หาดคลองเจ้า"
+          },
+          "description": {
+            "en": "Relax on the main beach. Calm, clear water perfect for swimming.",
+            "th": "พักผ่อนบนหาดหลัก น้ำสงบใสเหมาะสำหรับว่ายน้ำ"
+          },
+          "price_estimate": "Free"
+        },
+        {
+          "time": "18:30 - 20:00",
+          "title": {
+            "en": "Dinner & Stargazing",
+            "th": "อาหารเย็นและดูดาว"
+          },
+          "description": {
+            "en": "Eat at your resort or nearby restaurant. Minimal light pollution makes for excellent stargazing.",
+            "th": "กินที่รีสอร์ทหรือร้านใกล้ๆ มลพิษแสงน้อยทำให้ดูดาวได้ชัด"
+          },
+          "price_estimate": "300-500 THB"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": {
+        "en": "Island Exploration",
+        "th": "สำรวจเกาะ"
+      },
+      "activities": [
+        {
+          "time": "08:00 - 09:00",
+          "title": {
+            "en": "Breakfast",
+            "th": "อาหารเช้า"
+          },
+          "description": {
+            "en": "Leisurely breakfast at resort or local cafe.",
+            "th": "อาหารเช้าสบายๆ ที่รีสอร์ทหรือคาเฟ่ท้องถิ่น"
+          }
+        },
+        {
+          "time": "09:30 - 11:30",
+          "title": {
+            "en": "Klong Chao Waterfall",
+            "th": "น้ำตกคลองเจ้า"
+          },
+          "description": {
+            "en": "Morning visit when it's less crowded. Swim in natural pools. Short hike through jungle.",
+            "th": "ไปตอนเช้าคนน้อยกว่า ว่ายน้ำในสระธรรมชาติ เดินป่าสั้นๆ"
+          },
+          "price_estimate": "Free",
+          "map_link": "https://maps.google.com/?q=11.6612,102.5534"
+        },
+        {
+          "time": "12:00 - 13:30",
+          "title": {
+            "en": "Lunch at Baan Makok",
+            "th": "มื้อกลางวันที่บ้านมะกอก"
+          },
+          "description": {
+            "en": "Local family restaurant. Excellent crab curry and Thai dishes.",
+            "th": "ร้านอาหารครอบครัวท้องถิ่น แกงปูและอาหารไทยยอดเยี่ยม"
+          },
+          "price_estimate": "150-250 THB"
+        },
+        {
+          "time": "14:00 - 16:00",
+          "title": {
+            "en": "Ban Ao Yai Fishing Village",
+            "th": "หมู่บ้านชาวประมงบ้านอ่าวใหญ่"
+          },
+          "description": {
+            "en": "Explore the stilted fishing village. Great for photography. Buy fresh seafood for resort kitchen to cook.",
+            "th": "สำรวจหมู่บ้านชาวประมงบนเสา ถ่ายรูปสวย ซื้ออาหารทะเลสดให้ครัวรีสอร์ททำ"
+          },
+          "price_estimate": "Free"
+        },
+        {
+          "time": "16:30 - 18:30",
+          "title": {
+            "en": "Ao Phrao Beach Sunset",
+            "th": "พระอาทิตย์ตกที่หาดอ่าวพร้าว"
+          },
+          "description": {
+            "en": "One of the island's most beautiful beaches. Bring drinks and snacks for sunset viewing.",
+            "th": "หนึ่งในหาดที่สวยที่สุดของเกาะ นำเครื่องดื่มและขนมมาดูพระอาทิตย์ตก"
+          },
+          "price_estimate": "Free"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "title": {
+        "en": "Morning Bliss & Departure",
+        "th": "เช้าสบาย & ออกเดินทาง"
+      },
+      "activities": [
+        {
+          "time": "06:30 - 07:30",
+          "title": {
+            "en": "Sunrise Walk",
+            "th": "เดินเช้าดูพระอาทิตย์ขึ้น"
+          },
+          "description": {
+            "en": "Early morning beach walk. Best time to see the island before crowds.",
+            "th": "เดินหาดเช้าตรู่ เวลาที่ดีที่สุดดูเกาะก่อนคนเยอะ"
+          }
+        },
+        {
+          "time": "08:00 - 09:00",
+          "title": {
+            "en": "Final Breakfast",
+            "th": "อาหารเช้ามื้อสุดท้าย"
+          },
+          "description": {
+            "en": "Enjoy a slow breakfast. Soak in the last moments.",
+            "th": "กินอาหารเช้าช้าๆ ซึมซับช่วงเวลาสุดท้าย"
+          }
+        },
+        {
+          "time": "09:30 - 11:00",
+          "title": {
+            "en": "Last Swim & Pack",
+            "th": "ว่ายน้ำครั้งสุดท้าย & เก็บของ"
+          },
+          "description": {
+            "en": "One more dip in the sea before packing up.",
+            "th": "ลงทะเลอีกครั้งก่อนเก็บของ"
+          }
+        },
+        {
+          "time": "11:30 - 12:00",
+          "title": {
+            "en": "Transfer to Pier",
+            "th": "เดินทางไปท่าเรือ"
+          },
+          "description": {
+            "en": "Catch afternoon ferry back to mainland. Most resorts provide pier transfer.",
+            "th": "ขึ้นเรือเฟอร์รี่บ่ายกลับแผ่นดินใหญ่ รีสอร์ทส่วนใหญ่ส่งถึงท่าเรือ"
+          },
+          "price_estimate": "350 THB (ferry)"
+        }
+      ]
+    }
+  ],
+  "contributor_id": "jane-expat-trat"
+}

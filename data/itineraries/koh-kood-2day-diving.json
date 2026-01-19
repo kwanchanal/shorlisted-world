@@ -1,0 +1,150 @@
+{
+  "id": "koh-kood-2day-diving",
+  "destination_id": "koh-kood",
+  "title": {
+    "en": "2-Day Diving & Snorkeling Adventure",
+    "th": "2 วัน ผจญภัยดำน้ำและดำน้ำตื้น"
+  },
+  "description": {
+    "en": "Perfect for water lovers. Explore Koh Kood's underwater world with diving and snorkeling, plus time to relax on pristine beaches.",
+    "th": "เหมาะสำหรับคนรักน้ำ สำรวจโลกใต้น้ำเกาะกูดด้วยการดำน้ำและดำน้ำตื้น พร้อมเวลาพักผ่อนบนหาดบริสุทธิ์"
+  },
+  "duration_days": 2,
+  "difficulty": "easy",
+  "budget_band": "2,000-4,000 THB/day",
+  "hobbies": ["diving", "snorkeling", "beach"],
+  "days": [
+    {
+      "day": 1,
+      "title": {
+        "en": "Arrival & Snorkeling",
+        "th": "เดินทางถึง & ดำน้ำตื้น"
+      },
+      "activities": [
+        {
+          "time": "08:00 - 13:30",
+          "title": {
+            "en": "Ferry from Laem Sok to Koh Kood",
+            "th": "เรือเฟอร์รี่จากแหลมศอกไปเกาะกูด"
+          },
+          "description": {
+            "en": "Take the midday ferry. Bring snacks and water for the journey.",
+            "th": "ขึ้นเรือเฟอร์รี่เที่ยง นำขนมและน้ำติดมา"
+          },
+          "price_estimate": "350 THB"
+        },
+        {
+          "time": "14:00 - 15:00",
+          "title": {
+            "en": "Check-in & Settle",
+            "th": "เช็คอิน & พักผ่อน"
+          },
+          "description": {
+            "en": "Most resorts arrange pickup from pier. Take time to settle and apply sunscreen.",
+            "th": "รีสอร์ทส่วนใหญ่จัดรับที่ท่าเรือ ใช้เวลาเก็บของและทาครีมกันแดด"
+          }
+        },
+        {
+          "time": "15:30 - 17:30",
+          "title": {
+            "en": "Snorkeling at Ao Tapao",
+            "th": "ดำน้ำตื้นที่อ่าวตะเภา"
+          },
+          "description": {
+            "en": "Rent a longtail boat or kayak to reach the bay. Clear water with good coral visibility. Bring your own gear if possible.",
+            "th": "เช่าเรือหางยาวหรือคายัคไปอ่าว น้ำใสเห็นปะการังชัด นำอุปกรณ์มาเองถ้าทำได้"
+          },
+          "price_estimate": "500-800 THB (boat)",
+          "map_link": "https://maps.google.com/?q=11.6234,102.5456"
+        },
+        {
+          "time": "18:00 - 19:30",
+          "title": {
+            "en": "Sunset Dinner at Tinkerbell",
+            "th": "อาหารเย็นพระอาทิตย์ตกที่ทิงเกอร์เบลล์"
+          },
+          "description": {
+            "en": "Watch the sunset over fresh seafood. Try the grilled squid.",
+            "th": "ดูพระอาทิตย์ตกกินอาหารทะเลสด ลองปลาหมึกย่าง"
+          },
+          "price_estimate": "400-600 THB"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": {
+        "en": "Diving & Exploration",
+        "th": "ดำน้ำ & สำรวจ"
+      },
+      "activities": [
+        {
+          "time": "07:00 - 07:30",
+          "title": {
+            "en": "Breakfast at Resort",
+            "th": "อาหารเช้าที่รีสอร์ท"
+          },
+          "description": {
+            "en": "Early start for diving. Eat light - heavy breakfast can cause discomfort underwater.",
+            "th": "เริ่มเช้าสำหรับดำน้ำ กินเบาๆ - อาหารเช้าหนักทำให้ไม่สบายใต้น้ำ"
+          }
+        },
+        {
+          "time": "08:00 - 12:00",
+          "title": {
+            "en": "Two-Tank Dive Trip",
+            "th": "ทริปดำน้ำสองถัง"
+          },
+          "description": {
+            "en": "Join a morning dive trip. Sites include coral gardens and rocky outcrops. Suitable for beginners with discover scuba option.",
+            "th": "ร่วมทริปดำน้ำเช้า จุดดำน้ำรวมสวนปะการังและโขดหิน เหมาะกับมือใหม่มีตัวเลือกดิสคัฟเวอร์สคูบา"
+          },
+          "price_estimate": "2,500-3,500 THB",
+          "warnings": [
+            {
+              "en": "Don't fly within 18-24 hours of diving. Plan accordingly.",
+              "th": "อย่าบินภายใน 18-24 ชั่วโมงหลังดำน้ำ วางแผนตามนี้"
+            }
+          ]
+        },
+        {
+          "time": "12:30 - 14:00",
+          "title": {
+            "en": "Lunch at Baan Makok",
+            "th": "มื้อกลางวันที่บ้านมะกอก"
+          },
+          "description": {
+            "en": "Best crab curry on the island. Simple local restaurant. Cash only.",
+            "th": "แกงปูที่ดีที่สุดบนเกาะ ร้านท้องถิ่นเรียบง่าย เงินสดเท่านั้น"
+          },
+          "price_estimate": "150-250 THB"
+        },
+        {
+          "time": "14:30 - 16:30",
+          "title": {
+            "en": "Klong Chao Waterfall",
+            "th": "น้ำตกคลองเจ้า"
+          },
+          "description": {
+            "en": "Cool off in the freshwater pool. Bring towel and water shoes.",
+            "th": "ดับร้อนในสระน้ำจืด นำผ้าเช็ดตัวและรองเท้าน้ำมา"
+          },
+          "price_estimate": "Free",
+          "map_link": "https://maps.google.com/?q=11.6612,102.5534"
+        },
+        {
+          "time": "17:00 - 18:30",
+          "title": {
+            "en": "Beach Time & Departure Prep",
+            "th": "เวลาชายหาด & เตรียมออกเดินทาง"
+          },
+          "description": {
+            "en": "Last swim, pack up, and prepare for evening ferry or extend your stay.",
+            "th": "ว่ายน้ำครั้งสุดท้าย เก็บของ และเตรียมขึ้นเรือเย็นหรือต่อพัก"
+          }
+        }
+      ]
+    }
+  ],
+  "contributor_id": "jane-expat-trat"
+}

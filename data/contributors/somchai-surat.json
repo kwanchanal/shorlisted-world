@@ -1,0 +1,20 @@
+{
+  "id": "somchai-surat",
+  "name": "Somchai Prasert",
+  "photo": "/images/contributors/somchai-surat.svg",
+  "bio": {
+    "en": "Born and raised in Surat Thani, I've spent my entire life exploring southern Thailand's jungles and coastline. After working as a national park ranger for 15 years, I now guide visitors through Khao Sok and share the knowledge I've gained from decades in the forest.\n\nI know where to find the Rafflesia blooms, which trails have the best wildlife, and the safest swimming spots in Cheow Lan Lake. My passion is helping visitors understand not just how to visit these places, but why they matter.\n\nConservation is personal to me. Every guide I write includes tips on minimizing impact.",
+    "th": "เกิดและเติบโตในสุราษฎร์ธานี ผมใช้ชีวิตทั้งชีวิตสำรวจป่าและชายฝั่งภาคใต้ของไทย หลังจากทำงานเป็นเจ้าหน้าที่อุทยานแห่งชาติ 15 ปี ตอนนี้ผมนำนักท่องเที่ยวเที่ยวเขาสกและแบ่งปันความรู้จากหลายทศวรรษในป่า\n\nผมรู้ว่าจะหาดอกบัวผุดบานที่ไหน เส้นทางไหนมีสัตว์ป่ามากที่สุด และจุดว่ายน้ำที่ปลอดภัยที่สุดในทะเลสาบเชี่ยวหลาน ความหลงใหลของผมคือช่วยผู้เยี่ยมชมเข้าใจไม่แค่วิธีไปเที่ยวสถานที่เหล่านี้ แต่ทำไมมันถึงสำคัญ\n\nการอนุรักษ์เป็นเรื่องส่วนตัวสำหรับผม ทุกคู่มือที่ผมเขียนรวมเคล็ดลับลดผลกระทบ"
+  },
+  "years_local": 45,
+  "specialties": ["jungle trekking", "wildlife spotting", "conservation"],
+  "coverage_areas": ["Khao Sok", "Surat Thani", "Koh Samui", "Koh Phangan"],
+  "style_tags": ["nature", "wildlife", "eco-tourism", "local knowledge"],
+  "contributed_destinations": ["khao-sok"],
+  "social": [
+    {
+      "platform": "Facebook",
+      "url": "https://facebook.com/somchaikhaosok"
+    }
+  ]
+}

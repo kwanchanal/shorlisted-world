@@ -1,0 +1,182 @@
+{
+  "id": "chiang-dao-2day-nature",
+  "destination_id": "chiang-dao",
+  "title": {
+    "en": "2-Day Mountain & Cave Escape",
+    "th": "2 วัน หนีไปภูเขาและถ้ำ"
+  },
+  "description": {
+    "en": "Experience Chiang Dao's natural highlights - caves, hot springs, and mountain views - at a relaxed pace.",
+    "th": "สัมผัสไฮไลท์ธรรมชาติเชียงดาว - ถ้ำ บ่อน้ำพุร้อน และวิวภูเขา - อย่างสบายๆ"
+  },
+  "duration_days": 2,
+  "difficulty": "easy",
+  "budget_band": "800-1,500 THB/day",
+  "hobbies": ["hiking", "nature", "photography", "coffee"],
+  "days": [
+    {
+      "day": 1,
+      "title": {
+        "en": "Cave & Coffee",
+        "th": "ถ้ำและกาแฟ"
+      },
+      "activities": [
+        {
+          "time": "08:00 - 10:00",
+          "title": {
+            "en": "Bus from Chiang Mai",
+            "th": "รถบัสจากเชียงใหม่"
+          },
+          "description": {
+            "en": "Yellow bus from Chang Puak Gate. Tell driver 'Chiang Dao'. Scenic mountain road.",
+            "th": "รถเมล์เหลืองจากประตูช้างเผือก บอกคนขับ 'เชียงดาว' ถนนภูเขาสวย"
+          },
+          "price_estimate": "50 THB"
+        },
+        {
+          "time": "10:30 - 11:30",
+          "title": {
+            "en": "Check-in & Settle",
+            "th": "เช็คอินและพักผ่อน"
+          },
+          "description": {
+            "en": "Drop bags at guesthouse. Rent a motorbike if you haven't already.",
+            "th": "วางกระเป๋าที่เกสต์เฮาส์ เช่ามอเตอร์ไซค์ถ้ายังไม่ได้เช่า"
+          },
+          "price_estimate": "250 THB/day (bike)"
+        },
+        {
+          "time": "12:00 - 13:00",
+          "title": {
+            "en": "Lunch: Pa Thip Khao Soi",
+            "th": "มื้อกลางวัน: ป้าทิพย์ข้าวซอย"
+          },
+          "description": {
+            "en": "Legendary local khao soi. Simple shop, incredible noodles. Closes early - don't miss it.",
+            "th": "ข้าวซอยตำนานท้องถิ่น ร้านเรียบง่าย ก๋วยเตี๋ยวเหลือเชื่อ ปิดเร็ว - อย่าพลาด"
+          },
+          "price_estimate": "50-80 THB",
+          "warnings": [
+            {
+              "en": "Closes by 2pm. Go early or you'll miss out.",
+              "th": "ปิดตอนบ่าย 2 ไปเช้าไม่งั้นพลาด"
+            }
+          ]
+        },
+        {
+          "time": "13:30 - 16:00",
+          "title": {
+            "en": "Chiang Dao Cave Exploration",
+            "th": "สำรวจถ้ำเชียงดาว"
+          },
+          "description": {
+            "en": "Explore this vast cave system. Hire a local guide with lantern for the deeper chambers. Buddhist shrines inside.",
+            "th": "สำรวจระบบถ้ำกว้างใหญ่ จ้างไกด์ท้องถิ่นมีตะเกียงสำหรับโถงลึก มีศาลพุทธภายใน"
+          },
+          "price_estimate": "100 THB (guide)",
+          "map_link": "https://maps.google.com/?q=19.4012,98.9234"
+        },
+        {
+          "time": "16:30 - 17:30",
+          "title": {
+            "en": "Coffee at Chiang Dao Coffee",
+            "th": "กาแฟที่เชียงดาว คอฟฟี่"
+          },
+          "description": {
+            "en": "Excellent local roast with mountain views. Try the cold brew.",
+            "th": "กาแฟคั่วท้องถิ่นยอดเยี่ยมวิวภูเขา ลองโคลด์บรูว์"
+          },
+          "price_estimate": "80-120 THB"
+        },
+        {
+          "time": "18:00 - 20:00",
+          "title": {
+            "en": "Dinner at Chiang Dao Nest",
+            "th": "อาหารเย็นที่เชียงดาว เนสท์"
+          },
+          "description": {
+            "en": "Farm-to-table restaurant. Reserve in advance for dinner. Beautiful garden setting.",
+            "th": "ร้านอาหารฟาร์มถึงโต๊ะ จองล่วงหน้าสำหรับมื้อเย็น สวนสวย"
+          },
+          "price_estimate": "300-500 THB"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "title": {
+        "en": "Hot Springs & Temple",
+        "th": "บ่อน้ำพุร้อนและวัด"
+      },
+      "activities": [
+        {
+          "time": "07:00 - 08:00",
+          "title": {
+            "en": "Sunrise Coffee",
+            "th": "กาแฟยามเช้า"
+          },
+          "description": {
+            "en": "Misty mornings are magical here. Enjoy coffee and the cool mountain air.",
+            "th": "เช้าหมอกมหัศจรรย์ที่นี่ ดื่มกาแฟและอากาศภูเขาเย็นสบาย"
+          }
+        },
+        {
+          "time": "08:30 - 11:00",
+          "title": {
+            "en": "Wat Tham Pha Plong",
+            "th": "วัดถ้ำผาปล่อง"
+          },
+          "description": {
+            "en": "Forest meditation temple. 510 steps to the summit. Dress modestly, maintain silence.",
+            "th": "วัดป่าทำสมาธิ 510 ขั้นสู่ยอด แต่งกายสุภาพ รักษาความเงียบ"
+          },
+          "price_estimate": "Free (donation)",
+          "warnings": [
+            {
+              "en": "Cover shoulders and knees. This is an active monastery.",
+              "th": "ปิดไหล่และเข่า นี่คือวัดที่มีพระปฏิบัติ"
+            }
+          ]
+        },
+        {
+          "time": "11:30 - 12:30",
+          "title": {
+            "en": "Lunch Break",
+            "th": "พักกินข้าว"
+          },
+          "description": {
+            "en": "Light lunch in town before hot springs.",
+            "th": "มื้อกลางวันเบาๆ ในเมืองก่อนไปบ่อน้ำพุร้อน"
+          },
+          "price_estimate": "80-150 THB"
+        },
+        {
+          "time": "13:00 - 15:30",
+          "title": {
+            "en": "Pha Daeng Hot Springs",
+            "th": "บ่อน้ำพุร้อนผาแดง"
+          },
+          "description": {
+            "en": "Natural hot springs in the forest. Bring snacks for BBQ area. Less crowded on weekdays.",
+            "th": "บ่อน้ำพุร้อนธรรมชาติในป่า นำขนมมาสำหรับโซนบาร์บีคิว คนน้อยวันธรรมดา"
+          },
+          "price_estimate": "30 THB entrance",
+          "map_link": "https://maps.google.com/?q=19.3567,98.9412"
+        },
+        {
+          "time": "16:00 - 17:00",
+          "title": {
+            "en": "Return to Chiang Mai",
+            "th": "กลับเชียงใหม่"
+          },
+          "description": {
+            "en": "Last bus around 5pm. Or stay another night - there's more to explore.",
+            "th": "รถบัสเที่ยวสุดท้ายประมาณ 5 โมงเย็น หรืออยู่อีกคืน - ยังมีอะไรให้สำรวจอีก"
+          },
+          "price_estimate": "50 THB"
+        }
+      ]
+    }
+  ],
+  "contributor_id": "mark-chiang-mai"
+}
